@@ -1,0 +1,10 @@
+# 가상환경·빌드 부산물
+.venv/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+
+# 표본에서 나온 것은 올리지 않는다: 특징 행렬, 학습된 모델, 개별 파일 보고서
+data/
+models/
+runs/

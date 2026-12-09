@@ -1,0 +1,4 @@
+# 이진 파일은 줄바꿈 변환을 하지 않는다 (PDF 는 앞부분이 글자라서 Git 이 글 파일로 잘못 본다)
+*.pdf binary
+*.gif binary
+*.png binary
